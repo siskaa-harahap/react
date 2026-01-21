@@ -1,0 +1,142 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #d1d5db;
+  overflow-x: auto;
+}
+
+.admin-layout {
+  width: 1366px;
+  height: 768px;
+  margin: 0 auto;
+  display: flex;
+  overflow: hidden;
+  background: #e5e7eb;
+}
+
+.admin-sidebar {
+  width: 300px;
+  background: linear-gradient(180deg, #0b1c2d, #1e3a5f);
+  padding: 18px;
+  color: #ffffff;
+  flex-shrink: 0;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.3);
+}
+
+.admin-title {
+  font-size: 20px;
+  font-weight: 600;
+  text-align: center;
+  padding: 12px 0;
+  margin-bottom: 30px;
+  border-bottom: 1px solid #1e88e5;
+}
+
+.menu-list {
+  list-style: none;
+}
+
+.menu-list li {
+  padding: 14px 12px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #f1f5f9;
+  transition: all 0.3s ease;
+}
+
+.menu-list li:hover,
+.menu-list li.active {
+  background: linear-gradient(135deg, #1e88e5, #42a5f5);
+  transform: translateX(5px);
+  box-shadow: 0 4px 8px rgba(30, 136, 229, 0.4);
+}
+
+.admin-main {
+  width: calc(1366px - 300px);
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-header {
+  height: 80px;
+  padding: 0 20px;
+  background: linear-gradient(135deg, #0b1c2d, #1e3a5f);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.user-area button {
+  background: linear-gradient(135deg, #e74c3c, #c0392b);
+  border: none;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.user-area button:hover {
+  background: linear-gradient(135deg, #c0392b, #a93226);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(231, 76, 60, 0.4);
+}
+
+.admin-content {
+  height: calc(768px - 80px);
+  padding: 20px;
+  background: linear-gradient(135deg, #eeeeee, #e4dde1);
+  overflow-y: auto;
+}
+
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card {
+  position: relative;
+  height: 230px;
+  padding: 25px;
+  background: linear-gradient(135deg, #ffffff, #f8f9fa);
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.card h4 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #334155;
+  position: relative;
+  z-index: 2;
+}
+
+.card-pasien::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("/pasien.png") no-repeat center;
+  background-size: contain;
+  opacity: 0.75;
+  transition: opacity 0.3s ease;
+}
+
+.card-pasien:hover::after {
+  opacity: 1;
+}

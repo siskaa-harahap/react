@@ -1,0 +1,128 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+}
+
+body {
+  margin: 0;
+  overflow: hidden; 
+}
+
+.register-page {
+  width: 100vw;
+  height: 100vh;
+  background: linear-gradient(135deg, #254366, #1e88e5, #4caf50, #66bb6a, #90caf9); 
+  animation: gradientShift 10s ease infinite; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.register-page::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at 20% 80%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
+              radial-gradient(circle at 80% 20%, rgba(76, 175, 80, 0.1) 0%, transparent 50%); 
+}
+
+.register-card {
+  width: 380px;
+  background: rgba(247, 239, 239, 0.95);
+  backdrop-filter: blur(10px); 
+  padding: 40px 30px;
+  border-radius: 15px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4), 0 0 20px rgba(30, 136, 229, 0.3), 0 0 20px rgba(76, 175, 80, 0.2); 
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  position: relative;
+  z-index: 1;
+}
+
+.register-card h2 {
+  margin-bottom: 10px;
+  color: #0b1c2d;
+  font-weight: 600;
+  font-size: 28px;
+}
+
+.subtitle {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 30px;
+  font-weight: 300;
+}
+
+.register-card input {
+  width: 100%;
+  padding: 15px;
+  margin-bottom: 20px;
+  border: 1px solid #131111;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  background: rgba(253, 252, 252, 0.8);
+}
+
+.register-card input:focus {
+  border-color: #4caf50;
+  box-shadow: 0 0 10px rgba(76, 175, 80, 0.5); 
+  outline: none;
+}
+
+.register-card button {
+  width: 100%;
+  padding: 15px;
+  background: linear-gradient(135deg, #1069b8, #1e88e5, #4caf50); 
+  border: none;
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(16, 105, 184, 0.4), 0 4px 15px rgba(76, 175, 80, 0.3);
+}
+
+.register-card button:hover {
+  background: linear-gradient(135deg, #0d5a9e, #1565c0, #388e3c);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(16, 105, 184, 0.6), 0 6px 20px rgba(76, 175, 80, 0.5);
+}
+
+.login-text {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #333;
+}
+
+.login-text a {
+  color: #4caf50;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.login-text a:hover {
+  color: #2e7d32;
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@media (max-width: 480px) {
+  .register-card {
+    width: 90%;
+    padding: 30px 20px;
+  }
+  .register-card h2 {
+    font-size: 24px;
+  }
+}

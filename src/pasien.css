@@ -1,0 +1,220 @@
+* {
+  box-sizing: border-box;
+    margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.admin-layout {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+  background: linear-gradient(135deg, #0b1c2d, #1e3a5f); 
+}
+.admin-sidebar {
+  width: 230px;
+  min-width: 230px;
+  background: linear-gradient(180deg, #0b1c2d, #1e3a5f); 
+  padding: 18px;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.3); 
+  color: white;
+}
+
+.admin-title {
+  font-size: 20px;
+  margin-bottom: 30px;
+  background: transparent; 
+  color: #ffffff;
+  font-weight: 600;
+  text-align: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #1e88e5; 
+}
+.menu-list {
+  list-style: none;
+  padding: 0;
+}
+
+.menu-list li {
+  padding: 15px 12px; 
+  cursor: pointer;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  margin-bottom: 5px;
+  color: #ffffff;
+}
+
+.menu-list li.active,
+.menu-list li:hover {
+  background: linear-gradient(135deg, #1e88e5, #42a5f5);
+  box-shadow: 0 4px 8px rgba(30, 136, 229, 0.4); 
+  transform: translateX(5px); 
+}
+
+.admin-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.admin-header {
+  width: 100%; 
+  height: 100px;
+  background: linear-gradient(135deg, #0b1c2d, #1e3a5f); 
+  color: white;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3); 
+}
+
+.user-area button {
+  margin-left: 10px;
+  background: linear-gradient(135deg, #e74c3c, #c0392b); 
+  border: none;
+  color: white;
+  padding: 8px 15px; 
+  cursor: pointer;
+  border-radius: 6px; 
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.user-area button:hover {
+  background: linear-gradient(135deg, #c0392b, #a93226); 
+  transform: translateY(-2px); 
+  box-shadow: 0 4px 8px rgba(231, 76, 60, 0.4);
+}
+
+.admin-content {
+  flex: 1;
+  width: 100%;
+  padding: 20px;
+  background: linear-gradient(135deg, #ecf2fa, #d4e4f7);
+  overflow-y: auto;
+}
+
+.box {
+  width: 100%;
+  background: linear-gradient(135deg, rgb(117, 160, 224), rgb(100, 140, 200));
+  padding: 25px; 
+  margin-bottom: 20px;
+  border-radius: 10px; 
+  color: black;
+  box-shadow: 0 4px 15px rgba(117, 160, 224, 0.3); 
+  transition: all 0.3s ease;
+}
+
+.box:hover {
+  transform: translateY(-5px); 
+  box-shadow: 0 8px 20px rgba(117, 160, 224, 0.5);
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px; 
+}
+
+input,
+select {
+  width: 100%;
+  padding: 12px; 
+  border: 1px solid #b39f9f;
+  border-radius: 6px; 
+  transition: all 0.3s ease;
+  background: rgba(31, 25, 25, 0.9);
+}
+
+input:focus,
+select:focus {
+  border-color: #1e88e5;
+  box-shadow: 0 0 8px rgba(30, 136, 229, 0.5);
+  outline: none;
+}
+
+.btn-save {
+  margin-top: 15px;
+  background: linear-gradient(135deg, #55e691, #4caf50); 
+  color: white;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(85, 230, 145, 0.4);
+}
+
+.btn-save:hover {
+  background: linear-gradient(135deg, #4caf50, #388e3c);
+  transform: translateY(-2px); 
+  box-shadow: 0 6px 12px rgba(85, 230, 145, 0.6);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: linear-gradient(135deg, rgb(117, 160, 224), rgb(100, 140, 200)); 
+  color: black;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(117, 160, 224, 0.3); 
+}
+
+th {
+  background: linear-gradient(135deg, rgb(117, 160, 224), rgb(100, 140, 200)); 
+  color: black;
+  font-weight: 600;
+}
+
+th,
+td {
+  padding: 15px; 
+  border: 1px solid #f1c0c0;
+  text-align: center;
+  color: black;
+  transition: background 0.3s ease;
+}
+
+tr:hover {
+  background: rgba(78, 66, 66, 0.1); 
+}
+
+td button {
+  margin: 0 5px; 
+  padding: 8px 12px; 
+  background: linear-gradient(135deg, #121213, #333333);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+td button:hover {
+  background: linear-gradient(135deg, #333333, #555555);
+  transform: translateY(-2px); 
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+@media (max-width: 768px) {
+  .admin-sidebar {
+    width: 200px;
+    min-width: 200px;
+  }
+  .form-grid {
+    grid-template-columns: 1fr; 
+  }
+  .admin-header {
+    flex-direction: column;
+    height: auto;
+    padding: 15px;
+  }
+  .user-area {
+    margin-top: 10px;
+  }
+}
